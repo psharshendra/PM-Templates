@@ -5,7 +5,11 @@
 Maintained by **[Sangeeth H P](https://github.com/psharshendra)** — Azure Cloud PM | CSM® | MBA
 
 ---
+## ⭐ Featured
 
+- [From Meeting Transcript to RAID Log](./01-AI-Automation-PM/transcript-to-raid-log/): an AI workflow with a PM review gate
+
+---
 ## 📁 Repository Structure
 
 | Folder | Contents |
