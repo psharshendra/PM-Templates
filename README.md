@@ -14,11 +14,9 @@ Maintained by **[Sangeeth H P](https://github.com/psharshendra)** — Azure Clou
 
 | Folder | Contents |
 |---|---|
-| 📁 [01-AI-Automation-PM](./01-AI-Automation-PM) | AI tools guide, prompt library, workflow integration |
-| 📁 [02-Agile-Scrum](./02-Agile-Scrum) | Sprint planning, standups, retrospectives, DoD |
-| 📁 [03-Azure-Cloud-Delivery](./03-Azure-Cloud-Delivery) | Azure checklists, migration runbook, governance |
-| 📁 [04-Stakeholder-Management](./04-Stakeholder-Management) | RACI chart, comms plan, escalation matrix |
-| 📁 [05-Risk-Management](./05-Risk-Management) | Risk register, assessment matrix, issue log |
+| 📁 [1. AI Automation PM](./01-AI-Automation-PM) | AI tools guide, prompt library, workflow integration, transcript-to-RAID-log |
+| 📁 [2. Stakeholder Management](./04-Stakeholder-Management) | RACI chart |
+| 📁 [3. Risk Management](./05-Risk-Management) | Risk register |
 
 ---
 
