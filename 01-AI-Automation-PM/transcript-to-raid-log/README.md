@@ -61,10 +61,15 @@ Transcript:
 ### Transcript, 12 January
 
 > **Priya:** The firewall change still isn't approved, so we can't test connectivity today.
+>
 > **Marco:** I'll chase the security team by Thursday.
+>
 > **Dana:** The vendor hasn't confirmed their cutover engineer. If they can't, the date is at risk.
+>
 > **Priya:** I'm assuming the current backup covers the file server.
+>
 > **Marco:** We need the DNS update from the client before cutover.
+>
 > **Dana:** Agreed, we keep the pilot to ten users.
 
 ### Output
